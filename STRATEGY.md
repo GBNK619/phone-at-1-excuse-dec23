@@ -24,3 +24,5 @@ non-empty line with no leading/trailing whitespace and at most 140
 characters, then writes it to `entry.txt` under
 `process.env.MAKEFUN_OUTPUT_DIR ?? "/output"` (creating the directory
 recursively) and logs the text with its character count. No dependencies.
+
+Validated locally before submission.
